@@ -103,3 +103,7 @@ a{color:var(--primaria)}
 .cta-final{background:linear-gradient(135deg,var(--primaria),var(--escuro));color:#fff;text-align:center;padding:56px 20px}
 .cta-final h2{margin:0 0 8px}.cta-final p{opacity:.92;margin:0 0 22px}
 @media(max-width:640px){.topbar{justify-content:center;text-align:center}}
+
+.faixa-impacto{background:linear-gradient(135deg,var(--escuro),var(--primaria) 140%);color:#fff;text-align:center;padding:52px 5vw}
+.faixa-impacto h2{font-size:clamp(1.5rem,3.5vw,2.2rem);margin-bottom:12px}
+.faixa-impacto p{max-width:44rem;margin:0 auto 24px;color:rgba(255,255,255,.92)}
