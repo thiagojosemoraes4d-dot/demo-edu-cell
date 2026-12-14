@@ -16,14 +16,17 @@
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
   <div class="demo-bar" id="demoBar" hidden>Demonstração preparada para a Edu Cell — assim ficaria o site oficial da loja.</div>
 
+  <div class="topbar"><span>📍 <span data-config="endereco"></span> · <span data-config="cidade"></span></span><a data-config-href="tel" href="#">📞 <span data-config="telefoneExibicao"></span></a></div>
   <header class="header">
     <a class="logo" href="#inicio" aria-label="Início">
-      <img src="assets/logo.svg" alt="" width="40" height="40">
+      <img id="logoImg" src="assets/logo.svg" alt="" width="44" height="44">
       <span><strong data-config="empresa">Conecta Fix</strong><small data-config="slogan">Assistência técnica de celulares</small></span>
     </a>
     <nav class="nav" aria-label="Principal">
       <a href="#servicos">Serviços</a>
+      <a href="#marcas">Marcas</a>
       <a href="#como-funciona">Como funciona</a>
+      <a href="#faq">Dúvidas</a>
       <a href="#localizacao">Localização</a>
       <a href="#orcamento" class="nav-cta">Pedir orçamento</a>
     </nav>
@@ -50,12 +53,26 @@
       <div class="phone" aria-hidden="true">
         <div class="phone-screen">
           <div class="phone-notch"></div>
+          <img id="heroLogo" class="hero-logo" src="assets/logo.svg" alt="">
           <p class="phone-hello">Olá! 👋</p>
           <p class="phone-msg">Qual o problema do seu celular?</p>
           <div class="phone-chips"><span>Tela quebrada</span><span>Bateria</span><span>Não carrega</span></div>
           <p class="phone-reply">Pode trazer que a gente avalia pra você. ✅</p>
         </div>
       </div>
+    </section>
+
+    <section class="trust">
+      <div>🧾<strong>Orçamento antes de aprovar</strong><span>Você só autoriza depois de saber o valor</span></div>
+      <div>🛡️<strong>Serviço com garantia</strong><span>Consulte as condições na loja</span></div>
+      <div>⚡<strong>Diagnóstico rápido</strong><span>Avaliação do aparelho sem enrolação</span></div>
+      <div>💬<strong>Atendimento no WhatsApp</strong><span>Tire dúvidas sem sair de casa</span></div>
+    </section>
+
+    <section class="section marcas" id="marcas">
+      <h2>Atendemos as principais marcas</h2>
+      <p class="section-sub">Celulares e tablets de todas as marcas. Não achou a sua? Chame no WhatsApp.</p>
+      <div class="brand-chips"><span>Apple</span><span>Samsung</span><span>Motorola</span><span>Xiaomi</span><span>LG</span><span>Realme</span><span>Asus</span><span>Huawei</span></div>
     </section>
 
     <!-- SERVIÇOS -->
@@ -68,6 +85,8 @@
         <article class="card"><div class="card-icon">🔌</div><h3>Conector de carga</h3><p>Celular não carrega ou só carrega em uma posição? Reparamos a entrada do carregador.</p><button class="card-btn" data-servico="Conector de carga">Pedir orçamento →</button></article>
         <article class="card"><div class="card-icon">💧</div><h3>Caiu na água</h3><p>Aparelho molhado precisa de avaliação rápida. Traga o quanto antes para tentarmos recuperar.</p><button class="card-btn" data-servico="Aparelho molhado">Pedir orçamento →</button></article>
         <article class="card"><div class="card-icon">⚙️</div><h3>Software e sistema</h3><p>Travando, lento ou com erro de atualização? Fazemos diagnóstico e correção do sistema.</p><button class="card-btn" data-servico="Software / sistema">Pedir orçamento →</button></article>
+        <article class="card"><div class="card-icon">📷</div><h3>Câmera e alto-falante</h3><p>Foto embaçada, sem som ou microfone falhando? Trocamos o componente com defeito.</p><button class="card-btn" data-servico="Câmera / alto-falante">Pedir orçamento →</button></article>
+        <article class="card"><div class="card-icon">🎧</div><h3>Acessórios</h3><p>Capinhas, películas, carregadores e fones para proteger e completar seu aparelho.</p><button class="card-btn" data-servico="Acessórios">Pedir orçamento →</button></article>
         <article class="card"><div class="card-icon">🔧</div><h3>Placa e outros reparos</h3><p>Não liga, sem som, câmera com defeito ou outro problema? Avaliamos e passamos o orçamento.</p><button class="card-btn" data-servico="Outro reparo">Pedir orçamento →</button></article>
       </div>
     </section>
@@ -101,6 +120,8 @@
             <option>Conector de carga</option>
             <option>Aparelho molhado</option>
             <option>Software / sistema</option>
+            <option>Câmera / alto-falante</option>
+            <option>Acessórios</option>
             <option>Outro reparo</option>
             <option>Não sei o problema</option>
           </select>
@@ -112,6 +133,23 @@
         <button class="btn btn-whats btn-big" type="submit">💬 Enviar pelo WhatsApp</button>
         <small class="form-note">Sem cadastro e sem compromisso. Seus dados vão só para a conversa no WhatsApp.</small>
       </form>
+    </section>
+
+    <section class="section" id="faq">
+      <h2>Perguntas frequentes</h2>
+      <div class="faq">
+        <details><summary>Quanto custa o conserto?</summary><p>Depende do modelo do aparelho e do defeito. Chame no WhatsApp com a marca e o modelo que passamos o orçamento sem compromisso, antes de qualquer serviço.</p></details>
+        <details><summary>O serviço tem garantia?</summary><p>Sim, os reparos têm garantia. O prazo e as condições são informados no orçamento e na entrega do aparelho.</p></details>
+        <details><summary>Quanto tempo demora?</summary><p>Reparos simples, como tela e bateria, costumam ficar prontos no mesmo dia, conforme a disponibilidade da peça. Confirmamos o prazo no orçamento.</p></details>
+        <details><summary>Vocês atendem quais marcas?</summary><p>Apple, Samsung, Motorola, Xiaomi e outras marcas de celulares e tablets. Se o seu aparelho não estiver na lista, pergunte no WhatsApp.</p></details>
+        <details><summary>Preciso deixar o aparelho na loja?</summary><p>Sim, o reparo é feito na loja. Você acompanha o andamento pelo WhatsApp e testa o aparelho com a gente na retirada.</p></details>
+      </div>
+    </section>
+
+    <section class="cta-final">
+      <h2>Seu celular merece voltar a funcionar hoje</h2>
+      <p>Peça o orçamento agora e descubra quanto custa resolver.</p>
+      <a class="btn btn-whats btn-big" data-whats="Olá! Quero um orçamento para consertar meu celular." href="#" target="_blank" rel="noopener">💬 Pedir orçamento no WhatsApp</a>
     </section>
 
     <!-- LOCALIZAÇÃO -->

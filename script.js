@@ -16,6 +16,12 @@
   });
   if (c.empresa) document.title = c.empresa + " — " + (c.slogan || "");
   if (c.demo) document.getElementById("demoBar").hidden = false;
+  if (c.logo) {
+    document.getElementById("logoImg").src = c.logo;
+    document.getElementById("heroLogo").src = c.logo;
+    var fav = document.querySelector('link[rel="icon"]');
+    if (fav) { fav.href = c.logo; fav.type = "image/jpeg"; }
+  }
 
   function linkWhats(mensagem) {
     var numero = String(c.whatsapp || "").replace(/\D/g, "");
