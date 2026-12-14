@@ -103,5 +103,9 @@
     window.open(linkWhats(linhas.join("\n")), "_blank", "noopener");
   });
 
+  if (c.instagram) {
+    document.getElementById("linhaInstagram").hidden = false;
+    document.getElementById("linkInstagram").href = c.instagram;
+  }
   document.getElementById("ano").textContent = new Date().getFullYear();
 })();
