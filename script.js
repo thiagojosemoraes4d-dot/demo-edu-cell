@@ -108,4 +108,13 @@
     document.getElementById("linkInstagram").href = c.instagram;
   }
   document.getElementById("ano").textContent = new Date().getFullYear();
+
+  var btnPix = document.getElementById("btnPix");
+  if (btnPix) btnPix.addEventListener("click", function () {
+    if (c.pix) {
+      navigator.clipboard.writeText(c.pix).then(function () { btnPix.textContent = "Chave Pix copiada ✓"; });
+    } else {
+      window.open(waLink("Olá! Pode me passar a chave Pix para pagamento?"), "_blank");
+    }
+  });
 })();
